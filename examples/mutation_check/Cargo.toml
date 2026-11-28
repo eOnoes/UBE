@@ -1,0 +1,12 @@
+[package]
+name = "engine-mutation-check"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+engine = { path = "../../crates/engine" }
+tracing-subscriber.workspace = true
+
+tracing.workspace = true

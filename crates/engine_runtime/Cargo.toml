@@ -1,0 +1,43 @@
+[package]
+name = "engine_runtime"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[features]
+profiling = ["dep:tracing-tracy", "engine_physics/profiling", "engine_render/profiling"]
+asset-tools = ["engine_assets/asset-check", "engine_assets/pack-build"]
+playtest-headless = ["engine_render/headless"]
+resource-churn = ["development-watch", "engine_render/resource-churn"]
+development-watch = ["development-cook", "engine_assets/development-watch"]
+development-cook = ["engine_assets/development-cook"]
+
+[dependencies]
+image.workspace = true
+serde_json.workspace = true
+serde.workspace = true
+sha2.workspace = true
+toml.workspace = true
+ab_glyph.workspace = true
+glam.workspace = true
+egui.workspace = true
+engine_assets = { path = "../engine_assets" }
+engine_audio = { path = "../engine_audio" }
+engine_core = { path = "../engine_core" }
+engine_physics = { path = "../engine_physics" }
+engine_navigation = { path = "../engine_navigation" }
+engine_platform = { path = "../engine_platform" }
+engine_render = { path = "../engine_render" }
+engine_scene = { path = "../engine_scene" }
+thiserror.workspace = true
+tracing.workspace = true
+tracing-tracy = { workspace = true, optional = true }
+tracing-subscriber.workspace = true
+
+[target.'cfg(target_os = "windows")'.dependencies]
+windows-sys = { workspace = true, features = ["Win32_Foundation", "Win32_System_ProcessStatus", "Win32_System_Threading"] }
+gilrs.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

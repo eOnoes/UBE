@@ -1,0 +1,12 @@
+/target/
+/artifacts/
+/dist/
+__pycache__/
+*.py[cod]
+**/*.rs.bk
+.vs/
+.idea/
+
+.venv/
+
+/assets/test/generated/

@@ -1,0 +1,21 @@
+[package]
+name = "engine_audio"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[features]
+audio-cook = ["dep:vorbis_rs", "dep:serde"]
+
+[dependencies]
+engine_core = { path = "../engine_core" }
+tracing.workspace = true
+serde = { workspace = true, optional = true }
+lewton.workspace = true
+vorbis_rs = { workspace = true, optional = true }
+rodio.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

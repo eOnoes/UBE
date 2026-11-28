@@ -1,0 +1,8 @@
+# Depot Row release inputs; budgets and available .meta sidecars are included automatically.
+prefabs/persistence-building.prefab.json
+prefabs/persistence-district-prop.prefab.json
+models/BoxTextured.glb
+models/BoxTextured.SOURCE.md
+fonts/IBMPlexMono-Regular.ttf
+fonts/OFL.txt
+audio/footstep.wav

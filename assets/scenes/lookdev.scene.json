@@ -1,0 +1,11077 @@
+{
+  "version": 5,
+  "identity": {
+    "next_ordinary": "355"
+  },
+  "entities": [
+    {
+      "persistent_id": "1",
+      "id": 0,
+      "parent": null,
+      "transform": {
+        "translation": [
+          -4.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": "models/ModularBuilding.glb",
+      "model_pose": [
+        {
+          "node": {
+            "by": "name",
+            "value": "door_hinge"
+          },
+          "local": [
+            [
+              -4.371139e-8,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              -1.0,
+              0.0,
+              -4.371139e-8,
+              0.0
+            ],
+            [
+              -0.55,
+              0.05,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "collider": null
+    },
+    {
+      "persistent_id": "2",
+      "id": 1,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -0.55,
+          0.05,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": null
+    },
+    {
+      "persistent_id": "3",
+      "id": 2,
+      "parent": 1,
+      "transform": {
+        "translation": [
+          0.55,
+          1.15,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.55,
+          1.15,
+          0.04
+        ]
+      }
+    },
+    {
+      "persistent_id": "4",
+      "id": 3,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          -0.08,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "5",
+      "id": 4,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          -0.08,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "6",
+      "id": 5,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          -0.08,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "7",
+      "id": 6,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          -0.08,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "8",
+      "id": 7,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          -0.08,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "9",
+      "id": 8,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          -0.08,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "10",
+      "id": 9,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          -0.08,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "11",
+      "id": 10,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          -0.08,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "12",
+      "id": 11,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          -0.08,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "13",
+      "id": 12,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          3.12,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "14",
+      "id": 13,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          3.12,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "15",
+      "id": 14,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          3.12,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "16",
+      "id": 15,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          3.12,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "17",
+      "id": 16,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          3.12,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "18",
+      "id": 17,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          3.12,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "19",
+      "id": 18,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          3.12,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "20",
+      "id": 19,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          3.12,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "21",
+      "id": 20,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          3.12,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "22",
+      "id": 21,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          6.32,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "23",
+      "id": 22,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          6.32,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "24",
+      "id": 23,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          6.32,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "25",
+      "id": 24,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          6.32,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "26",
+      "id": 25,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          6.32,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "27",
+      "id": 26,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          6.32,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "28",
+      "id": 27,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          6.32,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "29",
+      "id": 28,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          6.32,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "30",
+      "id": 29,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          6.32,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "31",
+      "id": 30,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.8,
+          1.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "32",
+      "id": 31,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -1.2,
+          1.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "33",
+      "id": 32,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          0.4,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "34",
+      "id": 33,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          2.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "35",
+      "id": 34,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          1.6,
+          3.02
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "36",
+      "id": 35,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          1.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "37",
+      "id": 36,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -0.8,
+          1.2,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          1.2,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "38",
+      "id": 37,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.8,
+          1.2,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          1.2,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "39",
+      "id": 38,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          2.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "40",
+      "id": 39,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          1.2,
+          1.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "41",
+      "id": 40,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.8,
+          1.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "42",
+      "id": 41,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          0.4,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "43",
+      "id": 42,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          2.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "44",
+      "id": 43,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          1.6,
+          3.02
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "45",
+      "id": 44,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          1.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "46",
+      "id": 45,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          2.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "47",
+      "id": 46,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          1.2
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "48",
+      "id": 47,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          0.4,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "49",
+      "id": 48,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          2.8,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "50",
+      "id": 49,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.02,
+          1.6,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "51",
+      "id": 50,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "52",
+      "id": 51,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          0.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "53",
+      "id": 52,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          -0.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "54",
+      "id": 53,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          0.4,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "55",
+      "id": 54,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          2.8,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "56",
+      "id": 55,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.02,
+          1.6,
+          1.2246468e-18
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "57",
+      "id": 56,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "58",
+      "id": 57,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          -1.2
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "59",
+      "id": 58,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          -2.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "60",
+      "id": 59,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          0.4,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "61",
+      "id": 60,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          2.8,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "62",
+      "id": 61,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.02,
+          1.6,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "63",
+      "id": 62,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "64",
+      "id": 63,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.8,
+          1.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "65",
+      "id": 64,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          1.2,
+          1.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "66",
+      "id": 65,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          0.4,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "67",
+      "id": 66,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          2.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "68",
+      "id": 67,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          1.6,
+          -3.02
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "69",
+      "id": 68,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          1.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "70",
+      "id": 69,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          1.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          1.6,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "71",
+      "id": 70,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -1.2,
+          1.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "72",
+      "id": 71,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.8,
+          1.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "73",
+      "id": 72,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          0.4,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "74",
+      "id": 73,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          2.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "75",
+      "id": 74,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          1.6,
+          -3.02
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "76",
+      "id": 75,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          1.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "77",
+      "id": 76,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          -2.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "78",
+      "id": 77,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          -1.2
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "79",
+      "id": 78,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          0.4,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "80",
+      "id": 79,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          2.8,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "81",
+      "id": 80,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.02,
+          1.6,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "82",
+      "id": 81,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "83",
+      "id": 82,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          -0.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "84",
+      "id": 83,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          0.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "85",
+      "id": 84,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          0.4,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "86",
+      "id": 85,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          2.8,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "87",
+      "id": 86,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.02,
+          1.6,
+          1.2246468e-18
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "88",
+      "id": 87,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "89",
+      "id": 88,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          1.2
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "90",
+      "id": 89,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          2.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "91",
+      "id": 90,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          0.4,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "92",
+      "id": 91,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          2.8,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "93",
+      "id": 92,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.02,
+          1.6,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "94",
+      "id": 93,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "95",
+      "id": 94,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.8,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "96",
+      "id": 95,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -1.2,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "97",
+      "id": 96,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          3.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "98",
+      "id": 97,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          6.0,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "99",
+      "id": 98,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          4.8,
+          3.02
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "100",
+      "id": 99,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "101",
+      "id": 100,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          6.65,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "102",
+      "id": 101,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -0.8,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "103",
+      "id": 102,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.8,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "104",
+      "id": 103,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          3.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "105",
+      "id": 104,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          6.0,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "106",
+      "id": 105,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          4.8,
+          3.02
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "107",
+      "id": 106,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "108",
+      "id": 107,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          6.65,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "109",
+      "id": 108,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          1.2,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "110",
+      "id": 109,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.8,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "111",
+      "id": 110,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          3.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "112",
+      "id": 111,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          6.0,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "113",
+      "id": 112,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          4.8,
+          3.02
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "114",
+      "id": 113,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "115",
+      "id": 114,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          6.65,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "116",
+      "id": 115,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          2.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "117",
+      "id": 116,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          1.2
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "118",
+      "id": 117,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          3.6,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "119",
+      "id": 118,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          6.0,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "120",
+      "id": 119,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.02,
+          4.8,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "121",
+      "id": 120,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "122",
+      "id": 121,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          6.65,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "123",
+      "id": 122,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          0.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "124",
+      "id": 123,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          -0.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "125",
+      "id": 124,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          3.6,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "126",
+      "id": 125,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          6.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "127",
+      "id": 126,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.02,
+          4.8,
+          1.2246468e-18
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "128",
+      "id": 127,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "129",
+      "id": 128,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          6.65,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "130",
+      "id": 129,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          -1.2
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "131",
+      "id": 130,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          -2.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "132",
+      "id": 131,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          3.6,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "133",
+      "id": 132,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          6.0,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "134",
+      "id": 133,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.02,
+          4.8,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "135",
+      "id": 134,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "136",
+      "id": 135,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          3.0,
+          6.65,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "137",
+      "id": 136,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.8,
+          4.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "138",
+      "id": 137,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          1.2,
+          4.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "139",
+      "id": 138,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          3.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "140",
+      "id": 139,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          6.0,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "141",
+      "id": 140,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          4.8,
+          -3.02
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "142",
+      "id": 141,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          4.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "143",
+      "id": 142,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          2.0,
+          6.65,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "144",
+      "id": 143,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          4.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          1.6,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "145",
+      "id": 144,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          0.0,
+          6.65,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "146",
+      "id": 145,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -1.2,
+          4.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "147",
+      "id": 146,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.8,
+          4.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "148",
+      "id": 147,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          3.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "149",
+      "id": 148,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          6.0,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "150",
+      "id": 149,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          4.8,
+          -3.02
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "151",
+      "id": 150,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          4.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "152",
+      "id": 151,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -2.0,
+          6.65,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "153",
+      "id": 152,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          -2.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "154",
+      "id": 153,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          -1.2
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "155",
+      "id": 154,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          3.6,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "156",
+      "id": 155,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          6.0,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "157",
+      "id": 156,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.02,
+          4.8,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "158",
+      "id": 157,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "159",
+      "id": 158,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          6.65,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "160",
+      "id": 159,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          -0.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "161",
+      "id": 160,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          0.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "162",
+      "id": 161,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          3.6,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "163",
+      "id": 162,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          6.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "164",
+      "id": 163,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.02,
+          4.8,
+          1.2246468e-18
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "165",
+      "id": 164,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "166",
+      "id": 165,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          6.65,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "167",
+      "id": 166,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          1.2
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "168",
+      "id": 167,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          2.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "169",
+      "id": 168,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          3.6,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "170",
+      "id": 169,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          6.0,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "171",
+      "id": 170,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.02,
+          4.8,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "172",
+      "id": 171,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "173",
+      "id": 172,
+      "parent": 0,
+      "transform": {
+        "translation": [
+          -3.0,
+          6.65,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "174",
+      "id": 173,
+      "parent": null,
+      "transform": {
+        "translation": [
+          4.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": "models/ModularBuilding.glb",
+      "model_pose": [
+        {
+          "node": {
+            "by": "name",
+            "value": "door_hinge"
+          },
+          "local": [
+            [
+              -4.371139e-8,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              -1.0,
+              0.0,
+              -4.371139e-8,
+              0.0
+            ],
+            [
+              -0.55,
+              0.05,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "collider": null
+    },
+    {
+      "persistent_id": "175",
+      "id": 174,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -0.55,
+          0.05,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": null
+    },
+    {
+      "persistent_id": "176",
+      "id": 175,
+      "parent": 174,
+      "transform": {
+        "translation": [
+          0.55,
+          1.15,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.55,
+          1.15,
+          0.04
+        ]
+      }
+    },
+    {
+      "persistent_id": "177",
+      "id": 176,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          -0.08,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "178",
+      "id": 177,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          -0.08,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "179",
+      "id": 178,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          -0.08,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "180",
+      "id": 179,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          -0.08,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "181",
+      "id": 180,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          -0.08,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "182",
+      "id": 181,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          -0.08,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "183",
+      "id": 182,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          -0.08,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "184",
+      "id": 183,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          -0.08,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "185",
+      "id": 184,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          -0.08,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "186",
+      "id": 185,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          3.12,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "187",
+      "id": 186,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          3.12,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "188",
+      "id": 187,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          3.12,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "189",
+      "id": 188,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          3.12,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "190",
+      "id": 189,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          3.12,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "191",
+      "id": 190,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          3.12,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "192",
+      "id": 191,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          3.12,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "193",
+      "id": 192,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          3.12,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "194",
+      "id": 193,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          3.12,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "195",
+      "id": 194,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          6.32,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "196",
+      "id": 195,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          6.32,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "197",
+      "id": 196,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          6.32,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "198",
+      "id": 197,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          6.32,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "199",
+      "id": 198,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          6.32,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "200",
+      "id": 199,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          6.32,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "201",
+      "id": 200,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          6.32,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "202",
+      "id": 201,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          6.32,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "203",
+      "id": 202,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          6.32,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.08,
+          1.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "204",
+      "id": 203,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.8,
+          1.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "205",
+      "id": 204,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -1.2,
+          1.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "206",
+      "id": 205,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          0.4,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "207",
+      "id": 206,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          2.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "208",
+      "id": 207,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          1.6,
+          3.02
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "209",
+      "id": 208,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          1.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "210",
+      "id": 209,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -0.8,
+          1.2,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          1.2,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "211",
+      "id": 210,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.8,
+          1.2,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          1.2,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "212",
+      "id": 211,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          2.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "213",
+      "id": 212,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          1.2,
+          1.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "214",
+      "id": 213,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.8,
+          1.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "215",
+      "id": 214,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          0.4,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "216",
+      "id": 215,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          2.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "217",
+      "id": 216,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          1.6,
+          3.02
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "218",
+      "id": 217,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          1.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "219",
+      "id": 218,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          2.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "220",
+      "id": 219,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          1.2
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "221",
+      "id": 220,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          0.4,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "222",
+      "id": 221,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          2.8,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "223",
+      "id": 222,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.02,
+          1.6,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "224",
+      "id": 223,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "225",
+      "id": 224,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          0.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "226",
+      "id": 225,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          -0.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "227",
+      "id": 226,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          0.4,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "228",
+      "id": 227,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          2.8,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "229",
+      "id": 228,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.02,
+          1.6,
+          1.2246468e-18
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "230",
+      "id": 229,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "231",
+      "id": 230,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          -1.2
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "232",
+      "id": 231,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          -2.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "233",
+      "id": 232,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          0.4,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "234",
+      "id": 233,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          2.8,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "235",
+      "id": 234,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.02,
+          1.6,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "236",
+      "id": 235,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          1.6,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "237",
+      "id": 236,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.8,
+          1.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "238",
+      "id": 237,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          1.2,
+          1.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "239",
+      "id": 238,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          0.4,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "240",
+      "id": 239,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          2.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "241",
+      "id": 240,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          1.6,
+          -3.02
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "242",
+      "id": 241,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          1.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "243",
+      "id": 242,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          1.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          1.6,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "244",
+      "id": 243,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -1.2,
+          1.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "245",
+      "id": 244,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.8,
+          1.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "246",
+      "id": 245,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          0.4,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "247",
+      "id": 246,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          2.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "248",
+      "id": 247,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          1.6,
+          -3.02
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "249",
+      "id": 248,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          1.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "250",
+      "id": 249,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          -2.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "251",
+      "id": 250,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          -1.2
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "252",
+      "id": 251,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          0.4,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "253",
+      "id": 252,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          2.8,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "254",
+      "id": 253,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.02,
+          1.6,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "255",
+      "id": 254,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "256",
+      "id": 255,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          -0.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "257",
+      "id": 256,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          0.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "258",
+      "id": 257,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          0.4,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "259",
+      "id": 258,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          2.8,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "260",
+      "id": 259,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.02,
+          1.6,
+          1.2246468e-18
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "261",
+      "id": 260,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "262",
+      "id": 261,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          1.2
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "263",
+      "id": 262,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          2.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "264",
+      "id": 263,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          0.4,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "265",
+      "id": 264,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          2.8,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "266",
+      "id": 265,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.02,
+          1.6,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "267",
+      "id": 266,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          1.6,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "268",
+      "id": 267,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.8,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "269",
+      "id": 268,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -1.2,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "270",
+      "id": 269,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          3.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "271",
+      "id": 270,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          6.0,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "272",
+      "id": 271,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          4.8,
+          3.02
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "273",
+      "id": 272,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "274",
+      "id": 273,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          6.65,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "275",
+      "id": 274,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -0.8,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "276",
+      "id": 275,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.8,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "277",
+      "id": 276,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          3.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "278",
+      "id": 277,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          6.0,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "279",
+      "id": 278,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          4.8,
+          3.02
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "280",
+      "id": 279,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "281",
+      "id": 280,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          6.65,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "282",
+      "id": 281,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          1.2,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "283",
+      "id": 282,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.8,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "284",
+      "id": 283,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          3.6,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "285",
+      "id": 284,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          6.0,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "286",
+      "id": 285,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          4.8,
+          3.02
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "287",
+      "id": 286,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          4.8,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "288",
+      "id": 287,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          6.65,
+          3.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "289",
+      "id": 288,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          2.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "290",
+      "id": 289,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          1.2
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "291",
+      "id": 290,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          3.6,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "292",
+      "id": 291,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          6.0,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "293",
+      "id": 292,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.02,
+          4.8,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "294",
+      "id": 293,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "295",
+      "id": 294,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          6.65,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "296",
+      "id": 295,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          0.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "297",
+      "id": 296,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          -0.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "298",
+      "id": 297,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          3.6,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "299",
+      "id": 298,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          6.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "300",
+      "id": 299,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.02,
+          4.8,
+          1.2246468e-18
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "301",
+      "id": 300,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "302",
+      "id": 301,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          6.65,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "303",
+      "id": 302,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          -1.2
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "304",
+      "id": 303,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          -2.8
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "305",
+      "id": 304,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          3.6,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "306",
+      "id": 305,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          6.0,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "307",
+      "id": 306,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.02,
+          4.8,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "308",
+      "id": 307,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          4.8,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "309",
+      "id": 308,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          3.0,
+          6.65,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "310",
+      "id": 309,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.8,
+          4.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "311",
+      "id": 310,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          1.2,
+          4.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "312",
+      "id": 311,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          3.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "313",
+      "id": 312,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          6.0,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "314",
+      "id": 313,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          4.8,
+          -3.02
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "315",
+      "id": 314,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          4.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "316",
+      "id": 315,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          2.0,
+          6.65,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "317",
+      "id": 316,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          4.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          1.6,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "318",
+      "id": 317,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          0.0,
+          6.65,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "319",
+      "id": 318,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -1.2,
+          4.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "320",
+      "id": 319,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.8,
+          4.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "321",
+      "id": 320,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          3.6,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "322",
+      "id": 321,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          6.0,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "323",
+      "id": 322,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          4.8,
+          -3.02
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "324",
+      "id": 323,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          4.8,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "325",
+      "id": 324,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -2.0,
+          6.65,
+          -3.0
+        ],
+        "rotation": [
+          0.0,
+          1.0,
+          0.0,
+          6.123234e-17
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "326",
+      "id": 325,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          -2.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "327",
+      "id": 326,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          -1.2
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "328",
+      "id": 327,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          3.6,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "329",
+      "id": 328,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          6.0,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "330",
+      "id": 329,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.02,
+          4.8,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "331",
+      "id": 330,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "332",
+      "id": 331,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          6.65,
+          -2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "333",
+      "id": 332,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          -0.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "334",
+      "id": 333,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          0.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "335",
+      "id": 334,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          3.6,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "336",
+      "id": 335,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          6.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "337",
+      "id": 336,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.02,
+          4.8,
+          1.2246468e-18
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "338",
+      "id": 337,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "339",
+      "id": 338,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          6.65,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "340",
+      "id": 339,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          1.2
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "341",
+      "id": 340,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          2.8
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.2,
+          0.8,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "342",
+      "id": 341,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          3.6,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "343",
+      "id": 342,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          6.0,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.4,
+          0.09
+        ]
+      }
+    },
+    {
+      "persistent_id": "344",
+      "id": 343,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.02,
+          4.8,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.025,
+          0.8,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "345",
+      "id": 344,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          4.8,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.8,
+          0.025
+        ]
+      }
+    },
+    {
+      "persistent_id": "346",
+      "id": 345,
+      "parent": 173,
+      "transform": {
+        "translation": [
+          -3.0,
+          6.65,
+          2.0
+        ],
+        "rotation": [
+          0.0,
+          -0.70710677,
+          0.0,
+          0.70710677
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1.0,
+          0.25,
+          0.12
+        ]
+      }
+    },
+    {
+      "persistent_id": "347",
+      "id": 346,
+      "parent": null,
+      "transform": {
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": "models/ModularPavement.glb",
+      "collider": null
+    },
+    {
+      "persistent_id": "348",
+      "id": 347,
+      "parent": null,
+      "transform": {
+        "translation": [
+          0.0,
+          -0.24,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          10.0,
+          0.08,
+          10.0
+        ]
+      }
+    },
+    {
+      "persistent_id": "349",
+      "components": [
+        {
+          "type_name": "engine.light.v1",
+          "value": {
+            "fog_color": [
+              0.04500000178813934,
+              0.07000000029802322,
+              0.12999999523162842
+            ],
+            "fog_density": 0.013000000268220901,
+            "ground": [
+              0.003000000026077032,
+              0.004000000189989805,
+              0.008999999612569809
+            ],
+            "height_falloff": 0.17000000178813934,
+            "kind": "environment",
+            "sky": [
+              0.03999999910593033,
+              0.054999999701976776,
+              0.10999999940395355
+            ]
+          }
+        }
+      ],
+      "id": 348,
+      "parent": null,
+      "transform": {
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": null
+    },
+    {
+      "persistent_id": "350",
+      "components": [
+        {
+          "type_name": "engine.light.v1",
+          "value": {
+            "color": [
+              1.0,
+              0.49000000953674316,
+              0.25
+            ],
+            "intensity": 0.2800000011920929,
+            "kind": "directional"
+          }
+        }
+      ],
+      "id": 349,
+      "parent": null,
+      "transform": {
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          -0.19881564,
+          0.4023828,
+          0.08998061,
+          0.8890804
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": null
+    },
+    {
+      "persistent_id": "351",
+      "components": [
+        {
+          "type_name": "engine.light.v1",
+          "value": {
+            "color": [
+              1.0,
+              0.46000000834465027,
+              0.1599999964237213
+            ],
+            "intensity": 7.0,
+            "kind": "point",
+            "range": 5.0
+          }
+        }
+      ],
+      "id": 350,
+      "parent": null,
+      "transform": {
+        "translation": [
+          -4.0,
+          2.55,
+          3.65
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": null
+    },
+    {
+      "persistent_id": "352",
+      "components": [
+        {
+          "type_name": "engine.light.v1",
+          "value": {
+            "color": [
+              1.0,
+              0.46000000834465027,
+              0.1599999964237213
+            ],
+            "intensity": 7.0,
+            "kind": "point",
+            "range": 5.0
+          }
+        }
+      ],
+      "id": 351,
+      "parent": null,
+      "transform": {
+        "translation": [
+          4.0,
+          2.55,
+          3.65
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": null
+    },
+    {
+      "persistent_id": "353",
+      "components": [
+        {
+          "type_name": "engine.light.v1",
+          "value": {
+            "camera_relative": true,
+            "color": [
+              1.0,
+              0.9300000071525574,
+              0.800000011920929
+            ],
+            "inner_degrees": 12.0,
+            "intensity": 18.0,
+            "kind": "spot",
+            "outer_degrees": 24.0,
+            "range": 14.0
+          }
+        }
+      ],
+      "id": 352,
+      "parent": null,
+      "transform": {
+        "translation": [
+          0.08,
+          -0.06,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": null,
+      "collider": null
+    },
+    {
+      "persistent_id": "354",
+      "id": 353,
+      "parent": null,
+      "transform": {
+        "translation": [
+          0.0,
+          0.9,
+          4.2
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "model": "models/ChainLinkFence.glb",
+      "collider": {
+        "half_extents": [
+          1.25,
+          0.9,
+          0.04
+        ]
+      }
+    }
+  ]
+}

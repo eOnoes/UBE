@@ -1,0 +1,16 @@
+[package]
+name = "engine"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[features]
+profiling = ["engine_runtime/profiling"]
+asset-tools = ["engine_runtime/asset-tools"]
+playtest-headless = ["engine_runtime/playtest-headless"]
+development-watch = ["development-cook", "engine_runtime/development-watch"]
+development-cook = ["engine_runtime/development-cook"]
+
+[dependencies]
+engine_runtime = { path = "../engine_runtime" }

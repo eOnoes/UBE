@@ -1,0 +1,11 @@
+[package]
+name = "engine_navigation"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+engine_physics = { path = "../engine_physics" }
+engine_scene = { path = "../engine_scene" }
+thiserror.workspace = true

@@ -1,0 +1,263 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UBE skin regression fixture"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Root",
+      "translation": [
+        10,
+        0,
+        0
+      ],
+      "children": [
+        1,
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "name": "Mesh A",
+      "mesh": 0,
+      "skin": 0,
+      "translation": [
+        20,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Mesh B",
+      "mesh": 0,
+      "skin": 1,
+      "translation": [
+        30,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Armature",
+      "translation": [
+        1,
+        0,
+        0
+      ],
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "Arm",
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "children": [
+        6
+      ]
+    },
+    {
+      "name": "Hand",
+      "translation": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "Spacer",
+      "translation": [
+        0,
+        1,
+        0
+      ],
+      "children": [
+        5
+      ]
+    },
+    {
+      "name": "Rigid instance",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "JOINTS_0": 3,
+            "WEIGHTS_0": 4
+          },
+          "indices": 2
+        }
+      ]
+    }
+  ],
+  "skins": [
+    {
+      "name": "Hand first",
+      "joints": [
+        5,
+        4
+      ],
+      "skeleton": 3,
+      "inverseBindMatrices": 5
+    },
+    {
+      "name": "Arm first",
+      "joints": [
+        4,
+        5
+      ]
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 264,
+      "uri": "data:application/octet-stream;base64,AAAAAAAAAAAAAAAAAACAPwAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAABAAIAAAAAAQAAAAEAAAABAACAfwAA/wAAAAD/AAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAAAAAAAAAAACAPwAAAAAAADDBAACAwAAAAAAAAIA/AACAPwAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAgD8AAAAAAAAwwQAAAMAAAAAAAACAPwAAAAAAAABAAAAAAAAAgD8AAAAAAAAAAAAAQEAAAAAA"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 36
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 36,
+      "byteLength": 36
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 72,
+      "byteLength": 6
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 80,
+      "byteLength": 12
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 92,
+      "byteLength": 12
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 104,
+      "byteLength": 128
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 232,
+      "byteLength": 8
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 240,
+      "byteLength": 24
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 3,
+      "min": [
+        0,
+        0,
+        0
+      ],
+      "max": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "bufferView": 1,
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 3
+    },
+    {
+      "bufferView": 2,
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 3
+    },
+    {
+      "bufferView": 3,
+      "type": "VEC4",
+      "componentType": 5121,
+      "count": 3
+    },
+    {
+      "bufferView": 4,
+      "type": "VEC4",
+      "componentType": 5121,
+      "count": 3,
+      "normalized": true
+    },
+    {
+      "bufferView": 5,
+      "type": "MAT4",
+      "componentType": 5126,
+      "count": 2
+    },
+    {
+      "bufferView": 6,
+      "type": "SCALAR",
+      "componentType": 5126,
+      "count": 2,
+      "min": [
+        0
+      ],
+      "max": [
+        2
+      ]
+    },
+    {
+      "bufferView": 7,
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 2
+    }
+  ],
+  "animations": [
+    {
+      "name": "Reach",
+      "samplers": [
+        {
+          "input": 6,
+          "output": 7
+        }
+      ],
+      "channels": [
+        {
+          "sampler": 0,
+          "target": {
+            "node": 6,
+            "path": "translation"
+          }
+        }
+      ]
+    }
+  ]
+}

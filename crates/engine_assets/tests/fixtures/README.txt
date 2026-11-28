@@ -1,0 +1,4 @@
+model-v1.ubem is a frozen UBE UBEMDL v1 regression artifact generated from assets/models/BoxTextured.glb by the verified pre-collision cooker. Geometry/texture provenance and applicable notices are the same as that existing Khronos/Cesium sample; see THIRD_PARTY_NOTICES.html. It tests backward decoding independently of the v2 writer.
+model-v2.ubem is the frozen pre-tangent writer artifact (SHA b6eaba5a496b20f4a64f12046aed7f7cd61080c55203d8d15cfbe76a9bdad134), from the same attributed BoxTextured source. It independently exercises collision-preserving v2 backward decoding.
+
+model-v4-animated.ubem is the frozen pre-marker cooker output for two-skins.gltf. That fixture has two skins and one Reach clip. The payload is 3209 bytes, SHA-256 888bbe6983ac985968f0563cca3d2b8cf8fc13d918775cb3d3aa10d4b3304279. It checks old animation packs independently of the v5 writer.

@@ -1,0 +1,42 @@
+[package]
+name = "engine_assets"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[features]
+development-watch = ["development-cook", "dep:notify"]
+pack-build = ["model-cook", "material-cook", "texture-cook", "dep:engine_audio", "engine_audio/audio-cook", "dep:ab_glyph"]
+development-cook = ["model-cook", "material-cook", "texture-cook", "dep:engine_audio", "engine_audio/audio-cook"]
+material-cook = []
+model-cook = ["dep:meshopt", "dep:parry3d", "dep:mikktspace"]
+asset-check = ["dep:toml", "dep:engine_audio", "dep:ab_glyph"]
+texture-cook = ["dep:intel_tex_2"]
+
+[dependencies]
+mikktspace = { workspace = true, optional = true }
+parry3d = { workspace = true, optional = true }
+notify = { workspace = true, optional = true }
+engine_scene = { path = "../engine_scene" }
+ab_glyph = { workspace = true, optional = true }
+memmap2.workspace = true
+engine_audio = { path = "../engine_audio", optional = true }
+meshopt = { workspace = true, optional = true }
+toml = { workspace = true, optional = true }
+sha2.workspace = true
+bcdec_rs.workspace = true
+intel_tex_2 = { workspace = true, optional = true }
+base64.workspace = true
+engine_core = { path = "../engine_core" }
+serde.workspace = true
+serde_json = { workspace = true, features = ["raw_value"] }
+gltf = { workspace = true, features = ["extensions", "extras", "allow_empty_texture", "KHR_materials_emissive_strength"] }
+thiserror.workspace = true
+
+tracing.workspace = true
+urlencoding.workspace = true
+
+glam.workspace = true
+
+image.workspace = true

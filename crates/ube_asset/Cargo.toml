@@ -1,0 +1,11 @@
+[package]
+name = "ube-asset"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+engine_audio = { path = "../engine_audio", features = ["audio-cook"] }
+engine_assets = { path = "../engine_assets", features = ["texture-cook", "asset-check", "model-cook", "material-cook", "pack-build"] }
+serde_json.workspace = true

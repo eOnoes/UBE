@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "id": "9cb53b902bea42c2aa89053f9c5abc67",
+  "nodes": [
+    {
+      "key": "sidewalk", "name": "sidewalk", "parent": null,
+      "data": {
+        "transform": { "translation": [5, 0.1, -2], "rotation": [0, 0, 0, 1], "scale": [2, 0.2, 8] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "west-wall", "name": "west wall", "parent": null,
+      "data": {
+        "transform": { "translation": [-6, 2.7, -2], "rotation": [0, 0, 0, 1], "scale": [0.2, 5.4, 8] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "east-wall", "name": "east wall", "parent": null,
+      "data": {
+        "transform": { "translation": [2, 2.7, -2], "rotation": [0, 0, 0, 1], "scale": [0.2, 5.4, 8] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "rear-wall", "name": "rear wall", "parent": null,
+      "data": {
+        "transform": { "translation": [-2, 2.7, -6], "rotation": [0, 0, 0, 1], "scale": [8.2, 5.4, 0.2] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "partition-rear", "name": "partition rear", "parent": null,
+      "data": {
+        "transform": { "translation": [-2, 1.2, -3.95], "rotation": [0, 0, 0, 1], "scale": [0.2, 2.4, 3.9] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "partition-front", "name": "partition front", "parent": null,
+      "data": {
+        "transform": { "translation": [-2, 1.2, 0.95], "rotation": [0, 0, 0, 1], "scale": [0.2, 2.4, 2.1] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "door-lintel", "name": "door lintel", "parent": null,
+      "data": {
+        "transform": { "translation": [-2, 2.35, -1], "rotation": [0, 0, 0, 1], "scale": [0.2, 0.3, 1.8] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "upper-landing", "name": "upper landing", "parent": null,
+      "data": {
+        "transform": { "translation": [-2, 2.3, -4.75], "rotation": [0, 0, 0, 1], "scale": [8, 0.2, 2.5] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "roof", "name": "roof", "parent": null,
+      "data": {
+        "transform": { "translation": [-2, 5.3, -4.75], "rotation": [0, 0, 0, 1], "scale": [8, 0.2, 2.5] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "west-entrance", "name": "west entrance", "parent": null,
+      "data": {
+        "transform": { "translation": [-5.4, 1.1, 2], "rotation": [0, 0, 0, 1], "scale": [1.2, 2.2, 0.2] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "east-entrance", "name": "east entrance", "parent": null,
+      "data": {
+        "transform": { "translation": [1.4, 1.1, 2], "rotation": [0, 0, 0, 1], "scale": [1.2, 2.2, 0.2] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "stair-01", "name": "stair 01", "parent": null,
+      "data": {
+        "transform": { "translation": [-4, 0.1, 1.0], "rotation": [0, 0, 0, 1], "scale": [1.6, 0.2, 0.4] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "stair-02", "name": "stair 02", "parent": null,
+      "data": {
+        "transform": { "translation": [-4, 0.2, 0.6], "rotation": [0, 0, 0, 1], "scale": [1.6, 0.4, 0.4] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "stair-03", "name": "stair 03", "parent": null,
+      "data": {
+        "transform": { "translation": [-4, 0.3, 0.2], "rotation": [0, 0, 0, 1], "scale": [1.6, 0.6, 0.4] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "stair-04", "name": "stair 04", "parent": null,
+      "data": {
+        "transform": { "translation": [-4, 0.4, -0.2], "rotation": [0, 0, 0, 1], "scale": [1.6, 0.8, 0.4] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "stair-05", "name": "stair 05", "parent": null,
+      "data": {
+        "transform": { "translation": [-4, 0.5, -0.6], "rotation": [0, 0, 0, 1], "scale": [1.6, 1.0, 0.4] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "stair-06", "name": "stair 06", "parent": null,
+      "data": {
+        "transform": { "translation": [-4, 0.6, -1.0], "rotation": [0, 0, 0, 1], "scale": [1.6, 1.2, 0.4] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "stair-07", "name": "stair 07", "parent": null,
+      "data": {
+        "transform": { "translation": [-4, 0.7, -1.4], "rotation": [0, 0, 0, 1], "scale": [1.6, 1.4, 0.4] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "stair-08", "name": "stair 08", "parent": null,
+      "data": {
+        "transform": { "translation": [-4, 0.8, -1.8], "rotation": [0, 0, 0, 1], "scale": [1.6, 1.6, 0.4] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "stair-09", "name": "stair 09", "parent": null,
+      "data": {
+        "transform": { "translation": [-4, 0.9, -2.2], "rotation": [0, 0, 0, 1], "scale": [1.6, 1.8, 0.4] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "stair-10", "name": "stair 10", "parent": null,
+      "data": {
+        "transform": { "translation": [-4, 1.0, -2.6], "rotation": [0, 0, 0, 1], "scale": [1.6, 2.0, 0.4] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "stair-11", "name": "stair 11", "parent": null,
+      "data": {
+        "transform": { "translation": [-4, 1.1, -3.0], "rotation": [0, 0, 0, 1], "scale": [1.6, 2.2, 0.4] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    },
+    {
+      "key": "stair-12", "name": "stair 12", "parent": null,
+      "data": {
+        "transform": { "translation": [-4, 1.2, -3.4], "rotation": [0, 0, 0, 1], "scale": [1.6, 2.4, 0.4] },
+        "model": "models/BoxTextured.glb", "model_id": "a8b4057af412f24d1e5bf03505551a7c", "collider": { "half_extents": [0.5, 0.5, 0.5] }
+      }
+    }
+  ]
+}

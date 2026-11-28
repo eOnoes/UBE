@@ -1,0 +1,12 @@
+[package]
+name = "engine-street-blockout"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+engine = { path = "../../crates/engine" }
+tracing-subscriber.workspace = true
+
+tracing.workspace = true

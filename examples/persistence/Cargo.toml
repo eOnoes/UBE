@@ -1,0 +1,19 @@
+[package]
+name = "engine-persistence"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[features]
+playtest-headless = ["engine/playtest-headless"]
+asset-tools = ["engine/asset-tools"]
+
+[dependencies]
+engine = { path = "../../crates/engine" }
+serde.workspace = true
+serde_json.workspace = true
+tracing-subscriber.workspace = true
+
+[dev-dependencies]
+image.workspace = true

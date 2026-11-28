@@ -1,0 +1,17 @@
+# Initial content limits, per source asset; tune with measured game content.
+version = 1
+
+[prop]
+max_triangles = 50000
+max_texture_side = 2048
+max_texture_bytes = 33554432
+
+[building]
+max_triangles = 200000
+max_texture_side = 4096
+max_texture_bytes = 134217728
+
+[character]
+max_triangles = 100000
+max_texture_side = 4096
+max_texture_bytes = 134217728

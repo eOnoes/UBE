@@ -1,0 +1,13 @@
+[package]
+name = "engine-stress"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[features]
+resource-churn = ["dep:engine_runtime", "engine_runtime/resource-churn"]
+
+[dependencies]
+engine_runtime = { path = "../../crates/engine_runtime", optional = true }
+engine_render = { path = "../../crates/engine_render", features = ["stress"] }

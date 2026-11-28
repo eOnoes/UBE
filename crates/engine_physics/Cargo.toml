@@ -1,0 +1,21 @@
+[package]
+name = "engine_physics"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[features]
+profiling = []
+
+[dependencies]
+serde.workspace = true
+engine_scene = { path = "../engine_scene" }
+engine_assets = { path = "../engine_assets" }
+glam.workspace = true
+rapier3d.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+engine_assets = { path = "../engine_assets", features = ["model-cook"] }

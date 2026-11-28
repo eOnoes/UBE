@@ -1,0 +1,29 @@
+[package]
+name = "engine-street"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+default-run = "engine-street"
+
+[[bin]]
+name = "engine-street-check"
+path = "src/bin/check.rs"
+required-features = ["playtest-headless"]
+
+[[bin]]
+name = "engine-neighborhood-check"
+path = "src/bin/neighborhood.rs"
+required-features = ["playtest-headless"]
+
+[features]
+profiling = ["engine/profiling"]
+playtest-headless = ["engine/playtest-headless"]
+asset-tools = ["engine/asset-tools"]
+
+[dependencies]
+engine = { path = "../../crates/engine" }
+serde.workspace = true
+serde_json.workspace = true
+tracing-subscriber.workspace = true
+tracing.workspace = true

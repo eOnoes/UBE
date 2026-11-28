@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "id": "00000000000000000000000000000841",
+  "nodes": [
+    {
+      "key": "rear",
+      "name": "rear",
+      "parent": null,
+      "data": {
+        "transform": {
+          "translation": [
+            0.0,
+            1.0,
+            -1.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            4.0,
+            2.0,
+            0.2
+          ]
+        },
+        "model": "models/BoxTextured.glb",
+        "model_id": null,
+        "material": null,
+        "material_id": null,
+        "model_pose": [],
+        "collider": {
+          "half_extents": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "components": []
+      }
+    },
+    {
+      "key": "left",
+      "name": "left",
+      "parent": null,
+      "data": {
+        "transform": {
+          "translation": [
+            -2.0,
+            1.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.2,
+            2.0,
+            3.0
+          ]
+        },
+        "model": "models/BoxTextured.glb",
+        "model_id": null,
+        "material": null,
+        "material_id": null,
+        "model_pose": [],
+        "collider": {
+          "half_extents": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "components": []
+      }
+    },
+    {
+      "key": "right",
+      "name": "right",
+      "parent": null,
+      "data": {
+        "transform": {
+          "translation": [
+            2.0,
+            1.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.2,
+            2.0,
+            3.0
+          ]
+        },
+        "model": "models/BoxTextured.glb",
+        "model_id": null,
+        "material": null,
+        "material_id": null,
+        "model_pose": [],
+        "collider": {
+          "half_extents": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "components": []
+      }
+    },
+    {
+      "key": "roof",
+      "name": "roof",
+      "parent": null,
+      "data": {
+        "transform": {
+          "translation": [
+            0.0,
+            2.1,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            4.2,
+            0.2,
+            3.2
+          ]
+        },
+        "model": "models/BoxTextured.glb",
+        "model_id": null,
+        "material": null,
+        "material_id": null,
+        "model_pose": [],
+        "collider": {
+          "half_extents": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "components": []
+      }
+    },
+    {
+      "key": "front-left",
+      "name": "front-left",
+      "parent": null,
+      "data": {
+        "transform": {
+          "translation": [
+            -1.5,
+            1.0,
+            1.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            2.0,
+            0.2
+          ]
+        },
+        "model": "models/BoxTextured.glb",
+        "model_id": null,
+        "material": null,
+        "material_id": null,
+        "model_pose": [],
+        "collider": {
+          "half_extents": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "components": []
+      }
+    },
+    {
+      "key": "front-right",
+      "name": "front-right",
+      "parent": null,
+      "data": {
+        "transform": {
+          "translation": [
+            1.5,
+            1.0,
+            1.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            2.0,
+            0.2
+          ]
+        },
+        "model": "models/BoxTextured.glb",
+        "model_id": null,
+        "material": null,
+        "material_id": null,
+        "model_pose": [],
+        "collider": {
+          "half_extents": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "components": []
+      }
+    },
+    {
+      "key": "door",
+      "name": "door",
+      "parent": null,
+      "data": {
+        "transform": {
+          "translation": [
+            0.0,
+            1.0,
+            1.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.8,
+            2.0,
+            0.15
+          ]
+        },
+        "model": "models/BoxTextured.glb",
+        "model_id": null,
+        "material": null,
+        "material_id": null,
+        "model_pose": [],
+        "collider": {
+          "half_extents": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "components": []
+      }
+    }
+  ]
+}

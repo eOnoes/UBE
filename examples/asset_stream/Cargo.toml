@@ -1,0 +1,12 @@
+[package]
+name = "engine-asset-stream"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+engine_assets = {path="../../crates/engine_assets"}
+engine_render = {path="../../crates/engine_render"}
+engine_platform = {path="../../crates/engine_platform"}
+tracing-subscriber.workspace = true

@@ -1,0 +1,32 @@
+[package]
+name = "engine_render"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[features]
+profiling = []
+headless = []
+resource-churn = ["stress", "headless"]
+stress = ["dep:serde_json"]
+development-watch = ["development-cook", "engine_assets/development-watch"]
+development-cook = ["engine_assets/development-cook"]
+
+[dependencies]
+serde_json = { workspace = true, optional = true }
+engine_core = { path = "../engine_core" }
+engine_scene = { path = "../engine_scene" }
+bytemuck.workspace = true
+egui.workspace = true
+egui-wgpu.workspace = true
+engine_assets = { path = "../engine_assets" }
+engine_platform = { path = "../engine_platform" }
+glam.workspace = true
+pollster.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+wgpu.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

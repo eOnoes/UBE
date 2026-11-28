@@ -1,0 +1,9 @@
+# Native integrated street. The packager includes identity sidecars and budgets.
+prefabs/integrated-street.prefab.json
+models/BoxTextured.glb
+models/BoxTextured.SOURCE.md
+models/StreetWorker.glb
+models/StreetWorker.SOURCE.md
+fonts/IBMPlexMono-Regular.ttf
+fonts/OFL.txt
+audio/footstep.wav

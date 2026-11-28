@@ -1,0 +1,259 @@
+{
+  "version": 2,
+  "entities": [
+    {
+      "id": 0,
+      "parent": null,
+      "transform": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0.0,
+          1.0
+        ],
+        "scale": 1
+      },
+      "model": "assets/models/StreetBlockout.glb",
+      "model_id": "7a5e6d43c7e4def6aa6eab0eaa3527d8"
+    },
+    {
+      "id": 1,
+      "parent": null,
+      "transform": {
+        "translation": [
+          0,
+          -0.1,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0.0,
+          1.0
+        ],
+        "scale": 1
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          9,
+          0.1,
+          12
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "parent": null,
+      "transform": {
+        "translation": [
+          0,
+          0.1,
+          2.7
+        ],
+        "rotation": [
+          0,
+          0,
+          0.0,
+          1.0
+        ],
+        "scale": 1
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1,
+          0.1,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "parent": null,
+      "transform": {
+        "translation": [
+          0,
+          0.2,
+          1.7000000000000002
+        ],
+        "rotation": [
+          0,
+          0,
+          0.0,
+          1.0
+        ],
+        "scale": 1
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1,
+          0.2,
+          0.5000000000000001
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "parent": null,
+      "transform": {
+        "translation": [
+          0,
+          0.3,
+          0.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0.0,
+          1.0
+        ],
+        "scale": 1
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1,
+          0.3,
+          1.2
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "parent": null,
+      "transform": {
+        "translation": [
+          0,
+          0.2,
+          -1.7000000000000002
+        ],
+        "rotation": [
+          0,
+          0,
+          0.0,
+          1.0
+        ],
+        "scale": 1
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1,
+          0.2,
+          0.5000000000000001
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "parent": null,
+      "transform": {
+        "translation": [
+          0,
+          0.1,
+          -2.7
+        ],
+        "rotation": [
+          0,
+          0,
+          0.0,
+          1.0
+        ],
+        "scale": 1
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          1,
+          0.1,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "parent": null,
+      "transform": {
+        "translation": [
+          3,
+          0.25,
+          1
+        ],
+        "rotation": [
+          0,
+          0,
+          0.0,
+          1.0
+        ],
+        "scale": 1
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          0.6,
+          0.25,
+          1
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "parent": null,
+      "transform": {
+        "translation": [
+          -4.2179491924311225,
+          0.913397459621556,
+          2
+        ],
+        "rotation": [
+          0,
+          0,
+          0.25881904510252074,
+          0.9659258262890683
+        ],
+        "scale": 1
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          2,
+          0.1,
+          1.2
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "parent": null,
+      "transform": {
+        "translation": [
+          -4.913397459621556,
+          1.6820508075688771,
+          -4
+        ],
+        "rotation": [
+          0,
+          0,
+          0.49999999999999994,
+          0.8660254037844387
+        ],
+        "scale": 1
+      },
+      "model": null,
+      "collider": {
+        "half_extents": [
+          2,
+          0.1,
+          1.2
+        ]
+      }
+    }
+  ]
+}
